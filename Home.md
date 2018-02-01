@@ -1,1 +1,1 @@
-Welcome to the Hudozhnik.js wiki!
+Добро пожаловать на вики Художник.js
